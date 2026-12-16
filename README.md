@@ -1,4 +1,4 @@
-# restaurant-order-app
+# Restaurant Food Order App
 
 ` Projects Screenshot `
 ![](1-homepage-screenshot.png)
